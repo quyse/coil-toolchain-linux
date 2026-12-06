@@ -36,24 +36,24 @@
       "url": "https://apt.llvm.org/noble/dists/llvm-toolchain-noble-23/main/binary-amd64/Packages.gz"
     },
     "https://apt.llvm.org/resolute/dists/llvm-toolchain-resolute-23/main/binary-amd64/Packages.gz": {
-      "etag": "\"6b0e479a-3470\"",
-      "last-modified": "Tue, 01 Dec 2026 04:05:46 GMT",
+      "etag": "\"6b0f5983-3482\"",
+      "last-modified": "Tue, 01 Dec 2026 23:34:27 GMT",
       "name": "Packages.gz",
-      "sha256": "111csrvcr4wrcass6011p61bb4nq0zylvrn7k6d6w03fkhiacsav",
+      "sha256": "0px0d3yhiq6qn3kshblwk2nx8hash4nxzv1c346d34mm981sc479",
       "url": "https://apt.llvm.org/resolute/dists/llvm-toolchain-resolute-23/main/binary-amd64/Packages.gz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/main/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "1x708pdblsw5vc9xw4wxyhrlk7rrak4zdrz3pv336vhwy5dl5m96",
+      "sha256": "1jsfs9wcr5znb7cmvr9yikyx65wmi7zjf3b4nyzanf7bhwxg3qxs",
       "url": "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/main/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/universe/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "1dc21s0mlxksigy51rgwl4hrm44gi6clp8jiiqx77lvv0rs91ry3",
+      "sha256": "0k3896j958qsc2xl3d5pzj4r634ym01sm45zwqfpzachl3wmwf2f",
       "url": "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/universe/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/jammy/main/binary-amd64/Packages.xz": {
@@ -74,14 +74,14 @@
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "16b70c6fas51m1pakrcfi5sjy7vhm8zj3crx26zas8av8rn89yvq",
+      "sha256": "0hk2ggb57hcr1wq9z7a4wqwazyh4rlmvc6dw8pxm695k7rywdq6r",
       "url": "https://archive.ubuntu.com/ubuntu/dists/noble-updates/main/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/noble-updates/universe/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "1i918msl6g40bsh6g7kckd96b9afpjr1l5jplsqarpkiv104zfx5",
+      "sha256": "12vx8sjpvfs736lzm2xnnmirf9d003zbqfwf97kz1n8526qc6s5q",
       "url": "https://archive.ubuntu.com/ubuntu/dists/noble-updates/universe/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/noble/main/binary-amd64/Packages.xz": {
@@ -102,14 +102,14 @@
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "0wqdr7aisckrq4pvgac4f9gbzmai0y2wbhffqiknvp7nj2832nny",
+      "sha256": "1zxxw71n6lljjrfayc5j7rrn6n34bjgzqfndfiizkxfm68agwlmw",
       "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/main/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/universe/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "117z70gmw9kvn4ka7v86is91xm6ap1q423a4g7h9zclb5n7vsxn5",
+      "sha256": "0zdjhmx5k86anps3y3cdc4abvm03n6c5px3ma7gaibvkzl8d8ccp",
       "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/universe/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/resolute/main/binary-amd64/Packages.xz": {
