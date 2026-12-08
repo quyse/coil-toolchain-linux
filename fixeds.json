@@ -46,14 +46,14 @@
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "10dwkggsrm8mbyd03mvyyqxs6bzcsx6fl48jvs7qmb6hwsqpvrhi",
+      "sha256": "0xik1bsdafgqhw0s4lm2vyi9xxz4bmjxbp23bg41i643whs2zll5",
       "url": "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/main/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/universe/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "0w0psckxq6f7r4wi82lnbsmyk17xl27lpwik7vwnrkhddyalwlzr",
+      "sha256": "06ry60yd3afr32s1p7m7zdhpb363zs4a8k90py9rxzzzx6b81c94",
       "url": "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/universe/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/jammy/main/binary-amd64/Packages.xz": {
@@ -74,14 +74,14 @@
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "0agw8ck82pk41lavq61j1daa18b3rky3dm4ndsl0lzpisihq8s0f",
+      "sha256": "070rdfrzsbzzq3i2fzigd4gdf6ib1a3d9gm49p295zhqv1y3by5r",
       "url": "https://archive.ubuntu.com/ubuntu/dists/noble-updates/main/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/noble-updates/universe/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "03zkpg5fbjacwq2v5f8n78nvpb3yi4ngsg6g1llfm7zyjsxzkn8k",
+      "sha256": "0r5glinpr6imvl6v8qx8pr2r69qgz8m2y22d2v53pg1ripyyky2h",
       "url": "https://archive.ubuntu.com/ubuntu/dists/noble-updates/universe/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/noble/main/binary-amd64/Packages.xz": {
@@ -102,14 +102,14 @@
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "1zr41n55bqda1rc8a8rai7rpjva6l0qpriw8yapavf1byspir516",
+      "sha256": "11cb7vvgxlrdma54yph8b406hfmfrx560pxf6hza49g75farival",
       "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/main/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/universe/binary-amd64/Packages.xz": {
       "ignore_etag": true,
       "ignore_last_modified": true,
       "name": "Packages.xz",
-      "sha256": "1w5z7q6swqr1rx783vwf5z4018jwlbymlksv9drrjm1fmdpcwwb6",
+      "sha256": "05rs0mr4fas941sglxdm6pm64kb7qvqvw3vwbpr2cn7g5fzk9g8k",
       "url": "https://archive.ubuntu.com/ubuntu/dists/resolute-updates/universe/binary-amd64/Packages.xz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/resolute/main/binary-amd64/Packages.xz": {
