@@ -29,17 +29,17 @@
       "url": "https://apt.llvm.org/jammy/dists/llvm-toolchain-jammy-23/main/binary-amd64/Packages.gz"
     },
     "https://apt.llvm.org/noble/dists/llvm-toolchain-noble-23/main/binary-amd64/Packages.gz": {
-      "etag": "\"6b0f5b80-33f1\"",
-      "last-modified": "Tue, 01 Dec 2026 23:42:56 GMT",
+      "etag": "\"6b1fe37c-3477\"",
+      "last-modified": "Mon, 14 Dec 2026 12:39:24 GMT",
       "name": "Packages.gz",
-      "sha256": "1gmr569k8qc6hsqmwa9ci1wb3xvfk6mr0bplqb4anx506a3bd336",
+      "sha256": "1is25p16kq3gh7cwma28ar0v9mvzdlz1b26qfk5rmn9jgk4nb53x",
       "url": "https://apt.llvm.org/noble/dists/llvm-toolchain-noble-23/main/binary-amd64/Packages.gz"
     },
     "https://apt.llvm.org/resolute/dists/llvm-toolchain-resolute-23/main/binary-amd64/Packages.gz": {
-      "etag": "\"6b0f5983-3482\"",
-      "last-modified": "Tue, 01 Dec 2026 23:34:27 GMT",
+      "etag": "\"6b1ffd54-3508\"",
+      "last-modified": "Mon, 14 Dec 2026 14:29:40 GMT",
       "name": "Packages.gz",
-      "sha256": "0px0d3yhiq6qn3kshblwk2nx8hash4nxzv1c346d34mm981sc479",
+      "sha256": "0hzmfmz4s5wsnzzawh8ylsv730mb4qqarwjc0lnk9r3b9qbi59wd",
       "url": "https://apt.llvm.org/resolute/dists/llvm-toolchain-resolute-23/main/binary-amd64/Packages.gz"
     },
     "https://archive.ubuntu.com/ubuntu/dists/jammy-updates/main/binary-amd64/Packages.xz": {
